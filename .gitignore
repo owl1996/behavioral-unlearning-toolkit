@@ -1,0 +1,11 @@
+data/
+models*/
+results*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/
+.claude/settings.local.json
